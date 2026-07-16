@@ -43,6 +43,7 @@ This project is currently in the planning and design phase. The repository conta
 - Mobile application
 - AI-assisted victim prioritization
 
+## 
 
 ![image alt](https://github.com/jhm-lgtm/RFID-Driven-Disaster-Rescue-Drone-Coordination-System/blob/477184c748a5ab95d294cf05cfc6065b15f01ff6/ChatGPT%20Image%20Jul%2016%2C%202026%2C%2011_01_36%20PM.png)
 
